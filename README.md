@@ -2,7 +2,7 @@
 **ML Engineer & Impact-Driven Innovator** \
 *Turning complex algorithms into tools for healthier, equitable futures*
 
-🙋‍♂️ Hi! I’m Ethan, a Master of Engineering student at CentraleSupélec and Visiting Student at Bunne Lab (EPFL), open to opportunities in Machine Learning or BioAI from Q2 2027.
+🙋‍♂️ Hi! I’m Ethan, a final-year Master of Engineering student at CentraleSupélec, open to opportunities in machine learning or BioAI from Q2 2027.
 
 **Domains**: Healthcare ML • Computer Vision • Digital Pathology \
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff) ![PyTorch Lightning](https://img.shields.io/badge/PyTorch_Lightning-792ee5?logo=lightning&logoColor=white)
@@ -10,7 +10,7 @@
 ## 🎓 **Education & Experience**
 
 📑 **Visiting Student** @ [Bunne Lab - AI for Molecular Medicine (EPFL)](https://aimm.epfl.ch/) \
-Pretraining a 600M+ parameter marker-aware Vision Transformer on 25M+ H&E/IHC tiles, combining tissue morphology with protein language-model priors, and benchmarking it on Swiss hospital cohorts for real-world oncology. \
+Worked on pretraining a 600M+ parameter marker-aware Vision Transformer on 25M+ H&E/IHC tiles and benchmarking it on Swiss hospital cohorts. The model combines tissue morphology with protein language-model priors. \
 `Foundation Models` `Digital Pathology` `Representation Learning` `Oncology` `Run:AI`
 
 🧬 **AI Research Internship** @ [Scienta Lab](https://www.scientalab.com/) \
